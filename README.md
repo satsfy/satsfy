@@ -6,7 +6,7 @@ In my 6 years of experience, I have worked for [Coinbase](https://www.coinbase.c
 
 For more information, visit: [satsfy.cc](https://satsfy.cc). [Gitlab](https://gitlab.com/users/satsfy). [Rust Bitcoin Forgejo](https://git.rust-bitcoin.org/satsfy). [My Own Forgejo](https://git.satsfy.cc/satsfy).
 
-I invite you to visit some fun sites I made:
+I'd like to invite you to visit some fun sites I made:
 - [Map of Knowledge](https://map.satsfy.cc/), a taxonomic map of all knowledge, with each field drawn as a tech tree of the books that shaped it
 - [Elocute](https://elocute.satsfy.cc/), listen to any PDF as an audiobook, free
 - [Spiel](https://spiel.satsfy.cc/), record, edit and transcribe voice memos in the browser
